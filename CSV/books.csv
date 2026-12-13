@@ -76,7 +76,7 @@ One Punch Man;https://images-na.ssl-images-amazon.com/images/S/compressed.photo.
 One Punch Man;https://images-na.ssl-images-amazon.com/images/S/compressed.photo.goodreads.com/books/1562084396i/44652816.jpg;One Punch Man;Manga;;ONE;20;;1
 One Punch Man;https://images-na.ssl-images-amazon.com/images/S/compressed.photo.goodreads.com/books/1575052168l/52495290.jpg;One Punch Man;Manga;;ONE;21;;1
 One Punch Man;https://images-na.ssl-images-amazon.com/images/S/compressed.photo.goodreads.com/books/1598979607i/48910396.jpg;One Punch Man;Manga;;ONE;22;;1
-One Punch Man;https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1623592955i/56898059.jpg;One Punch Man;Manga;;ONE;23;;0
+One Punch Man;https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1623592955i/56898059.jpg;One Punch Man;Manga;;ONE;23;;1
 Neuromancer;https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1554437249l/6088007._SY475_.jpg;Sprawl;Roman;W.;Gibson;1;;1
 ATLA: The Promise;https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1606691728l/56088604.jpg;Avatar;Comic;G. L.;Yang;1;ATLA;1
 ATLA: The Search;https://images-na.ssl-images-amazon.com/images/S/compressed.photo.goodreads.com/books/1596712555i/53347560.jpg;Avatar;Comic;G. L.;Yang;2;ATLA;1
@@ -90,7 +90,7 @@ Dune Messiah;https://images-na.ssl-images-amazon.com/images/S/compressed.photo.g
 Paper Girls;https://images-na.ssl-images-amazon.com/images/S/compressed.photo.goodreads.com/books/1656764541i/28204534.jpg;Paper Girls;Comic;B. K.;Vaughan;1;;1
 Paper Girls;https://images-na.ssl-images-amazon.com/images/S/compressed.photo.goodreads.com/books/1656849325i/31338724.jpg;Paper Girls;Comic;B. K.;Vaughan;2;;1
 Paper Girls;https://images-na.ssl-images-amazon.com/images/S/compressed.photo.goodreads.com/books/1656928248i/34504722.jpg;Paper Girls;Comic;B. K.;Vaughan;3;;0
-Love Triangle;https://images-na.ssl-images-amazon.com/images/S/compressed.photo.goodreads.com/books/1705667144i/75623468.jpg;Love Triangle;Nonfiction;M.;Parker;1;;0
+Love Triangle;https://images-na.ssl-images-amazon.com/images/S/compressed.photo.goodreads.com/books/1705667144i/75623468.jpg;Love Triangle;Nonfiction;M.;Parker;1;;0,5
 Dawn of the Bunny Suicides;https://images-na.ssl-images-amazon.com/images/S/compressed.photo.goodreads.com/books/1420981329i/9542800.jpg;Bunny Suicides;Comic;A.;Riley;1;;1
 The Hobbit;https://images-na.ssl-images-amazon.com/images/S/compressed.photo.goodreads.com/books/1386630220i/19319788.jpg;Middle Earth;Roman;J. R. R.;Tolkien;1;;1
 The Guy She Was Interested <br>In Wasn't a Guy at All;https://images-na.ssl-images-amazon.com/images/S/compressed.photo.goodreads.com/books/1727731487i/212294563.jpg;The Guy She Was Interested In Wasn't a Guy at All;Manga;S.;Arai;1;;1
@@ -102,10 +102,11 @@ Suzume;https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/
 Astroprisma;;Astroprisma;TTRPG;C.;Mera;1;;1
 Project Hail Mary;https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1764703833i/54493401.jpg;Project Hail Mary;Roman;A.;Weir;1;;1
 Frieren: Beyond Journey's End;https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1625673662i/57147096.jpg;Frieren: Beyond Journey's End;Manga;K.;Yamada;1;;1
-Avatar Legends: City of Echoes;https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1740840422i/207003662.jpg;Avatar;Roman;J. I.;Lin;1;Avatar Legends;0,5
+Avatar Legends: City of Echoes;https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1740840422i/207003662.jpg;Avatar;Roman;J. I.;Lin;1;Avatar Legends;1
 Mistborn;https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1735591059i/223111967.jpg;Cosmere;Roman;B.;Sanderson;1;The Mistborn Saga;0
 The Well of Ascension;https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1722448321i/175981572.jpg;Cosmere;Roman;B.;Sanderson;2;The Mistborn Saga;0
 The Hero of Ages;https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1722448444i/6547259.jpg;Cosmere;Roman;B.;Sanderson;3;The Mistborn Saga;0
 The Stars Beyond;https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1666538075i/60771941.jpg;Twilight Imperium;Roman;C.;Llewelyn-Wells;1;Anthology;0
-Life is Strange: Heatwaves;https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1698470679i/200870245.jpg;Life is Strange;Roman;B.;Morris;1;Heatwaves;0
-The End of Eternity;https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1598935077i/55200302.jpg;The End of Eternity;Roman;I.;Asimov;1;;0
+Life is Strange: Heatwaves;https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1698470679i/200870245.jpg;Life is Strange;Roman;B.;Morris;1;Heatwaves;1
+The End of Eternity;https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1598935077i/55200302.jpg;The End of Eternity;Roman;I.;Asimov;1;;1
+Game Over: Blork Raider;https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1437089818i/888283.jpg;Game Over;Comic;;Midam;1;;1
