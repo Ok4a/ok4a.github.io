@@ -27,11 +27,11 @@ for series in Ser:
     writeHTML(series.entries, series.name, f'{series.name}_{csv_name}', compress_series_entries = True)
 
 
-csv_name = 'books'
-Ser, Ent = loadData(csv_name, createFun = createBookData)
-writeHTML(Ent, 'Bøger', csv_name, compress_series_entries = True, start_compressed = True)
-for series in Ser:
-    print(series.name)
-    writeHTML(series.entries, series.name, f'{series.name}_{csv_name}', compress_series_entries = True)
+# csv_name = 'books'
+# Ser, Ent = loadData(csv_name, createFun = createBookData)
+# writeHTML(Ent, 'Bøger', csv_name, compress_series_entries = True, start_compressed = True)
+# for series in Ser:
+#     print(series.name)
+#     writeHTML(series.entries, series.name, f'{series.name}_{csv_name}', compress_series_entries = True)
 
 
